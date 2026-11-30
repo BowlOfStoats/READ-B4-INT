@@ -19,7 +19,7 @@ Paramore
  
  DNI 
  
- Basic (Racists, "MAPs" {you're just pedos, STFU}, homophobes, ableist, sexist, zoos, transphobes, xenophobes, etc.)⠀. . . Radqueers . . .  Endo/Willow/Trans "systems" . . . Under 18 . . . Anti Xenogender (they're not "hurting the trans community, STFU) . . . AI "art" supporters . . . Ageplayers + supporters 
+ Basic (Racists, "MAPs" {you're just pedos, STFU}, homophobes, ableist, sexist, zoos, transphobes, xenophobes, etc.)⠀. . . Radqueers . . .  Endo/Willow/Trans "systems" . . . Under 18 . . . Anti Xenogender (they're not "hurting the trans community", STFU) . . . AI "art" supporters . . . Ageplayers + supporters 
  
  ╰───────┄🤎
 <img width="768" height="279" alt="Untitled395_20261130154513" src="https://github.com/user-attachments/assets/94a773f1-9f16-4913-9d24-0a118bffa1da" />
