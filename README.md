@@ -25,6 +25,7 @@ Paramore
  ⠀. . . Under 18 
  ︵ Anti Xenogender  
  ⠀. . . AI "art" supporters  
+ ︵ Ageplayers + supporters
  
  ╰───────┄🤎
 <img width="768" height="279" alt="Untitled395_20261130154513" src="https://github.com/user-attachments/assets/94a773f1-9f16-4913-9d24-0a118bffa1da" />
